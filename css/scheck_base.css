@@ -1,0 +1,201 @@
+    html, body {
+        width: 100%;
+        height: 100%;
+        margin: 0 auto;
+        background-color: #F9EFF1;
+    }
+    table {
+        margin: 0px 0px 0px 20px;
+        word-break: break-all;
+        word-wrap: break-word;
+    }
+    th,tr,td {
+        font-size: 90%;
+        /*white-space: nowrap;*/
+        table-layout: fixed;
+    }
+    #disButton {
+        width:120px;
+        font-size:12px;
+        font-weight:bold;
+        text-decoration:none;
+        text-align:center;
+        padding:4px 0 4px;
+        color:#c0c0c0;
+        background-color:#dcdcdc;
+        border-radius:5px;
+    }
+    #nodisButton {
+        width:120px;
+        font-size:12px;
+        font-weight:bold;
+        text-decoration:none;
+        text-align:center;
+        padding:4px 0 4px;
+        color:#fff;
+        background-color:#49a9d4;
+        border-radius:5px;
+    }
+    #disButtonW {
+        width:160px;
+        font-size:12px;
+        font-weight:bold;
+        text-decoration:none;
+        text-align:center;
+        padding:4px 0 4px;
+        color:#c0c0c0;
+        background-color:#dcdcdc;
+        border-radius:5px;
+    }
+    #nodisButtonW {
+        width:160px;
+        font-size:12px;
+        font-weight:bold;
+        text-decoration:none;
+        text-align:center;
+        padding:4px 0 4px;
+        color:#fff;
+        background-color:#49a9d4;
+        border-radius:5px;
+    }
+    #disButtonW2 {
+        width:200px;
+        font-size:12px;
+        font-weight:bold;
+        text-decoration:none;
+        text-align:center;
+        padding:4px 0 4px;
+        color:#c0c0c0;
+        background-color:#dcdcdc;
+        border-radius:5px;
+    }
+    #nodisButtonW2 {
+        width:200px;
+        font-size:12px;
+        font-weight:bold;
+        text-decoration:none;
+        text-align:center;
+        padding:4px 0 4px;
+        color:#fff;
+        background-color:#49a9d4;
+        border-radius:5px;
+    }
+    #disButtonM {
+        width:50px;
+        font-size:12px;
+        font-weight:bold;
+        text-decoration:none;
+        text-align:center;
+        padding:4px 0 4px;
+        color:#c0c0c0;
+        background-color:#dcdcdc;
+        border-radius:5px;
+    }
+    #nodisButtonM {
+        width:50px;
+        font-size:12px;
+        font-weight:bold;
+        text-decoration:none;
+        text-align:center;
+        padding:4px 0 4px;
+        color:#fff;
+        background-color:#49a9d4;
+        border-radius:5px;
+    }
+    #disButtonS {
+        width:30px;
+        font-size:12px;
+        font-weight:bold;
+        text-decoration:none;
+        text-align:center;
+        padding:4px 0 4px;
+        color:#c0c0c0;
+        background-color:#dcdcdc;
+        border-radius:5px;
+    }
+    #nodisButtonS {
+        width:30px;
+        font-size:12px;
+        font-weight:bold;
+        text-decoration:none;
+        text-align:center;
+        padding:4px 0 4px;
+        color:#fff;
+        background-color:#49a9d4;
+        border-radius:5px;
+    }
+    #footer {
+        position: absolute;
+        font-size: 80%;
+        bottom: 0;
+        width: 100%;
+        height: 20px;
+        background-color: #F5FFFA;
+    }
+    #footerFixed {
+        position: fixed;
+        font-size: 80%;
+        bottom: 0;
+        width: 100%;
+        height: 20px;
+        background-color: #F5FFFA;
+    }
+    #jquery-ui-datepicker-wrap img {
+        vertical-align: middle;
+        margin-left: 2px;
+        border: 1px solid dimgray;
+    }
+    .ui-datepicker {
+        font-size: 70%;
+    }
+
+/*---追加---*/
+.m-0{
+    margin: 0 auto;
+}
+.ta-c{
+    text-align: center;
+}
+.ta-s{
+    text-align: start;
+}
+.ta-e{
+    text-align: end;
+}
+.color-1{
+    color: #112b79;
+}
+.color-2{
+    color: red;
+}
+.color-3{
+    color: blue;
+}
+.color-4{
+    color: white;
+}
+.bgcolor-1{
+    background-color: #191970;
+}
+.bgcolor-2{
+    background-color: #e6EEEE;
+}
+.bgcolor-3{
+    background-color: #112b79;
+}
+.bgcolor-4{
+    background-color: #fff5ee;
+}
+.ui-datepicker-trigger{
+    vertical-align: middle;
+}
+.p-r{
+    position: relative;
+}
+.p-a{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateY(-50%) translateX(-50%);
+    -webkit-transform: translateY(-50%) translateX(-50%);
+}

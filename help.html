@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>ヘルプ｜ストレスチェック事業所サイト</title>
+
+<link rel="stylesheet" type="text/css" href="css/scheck_base.css">
+
+<style>
+  body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    background-color: #F9EFF1;
+  }
+
+  /* ヘッダー帯 */
+  .header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background: #191970;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    box-sizing: border-box;
+    z-index: 1000;
+    border-bottom: 3px solid #003766;
+  }
+
+  .header img {
+    height: 50px;
+    margin-right: 15px;
+  }
+
+  .header-title {
+    font-size: 1.4em;
+    font-weight: bold;
+  }
+
+  /* 固定目次 */
+  .toc {
+    position: fixed;
+    top: 80px;
+    left: 0;
+    width: 240px;
+    height: calc(100% - 80px);
+    overflow-y: auto;
+    background: #fafafa;
+    border-right: 1px solid #ddd;
+    padding: 15px;
+  }
+
+  .toc ol {
+    padding-left: 1.2em;
+  }
+
+  /* 本文 */
+  .content {
+    margin-left: 260px;
+    padding: 20px;
+    max-width: 900px;
+  }
+
+  h2, h3 {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 4px;
+  }
+  h2 { border-bottom-width: 2px; }
+
+  table.help-table td {
+    padding: 6px;
+  }
+</style>
+</head>
+
+<body>
+
+<!-- ヘッダー帯 -->
+<div class="header">
+  <img src="img/company_logo.gif" alt="会社ロゴ">
+  <div class="header-title">ストレスチェック事業所サイト｜ヘルプ</div>
+</div>
+
+<!-- 固定目次 -->
+<div class="toc">
+  <strong>目次</strong>
+  <ol>
+    <li><a href="#login">ログイン</a></li>
+    <li><a href="#ex-head">受診者一覧：上部メニュー</a></li>
+    <li><a href="#ex-list">受診者一覧：下部一覧</a></li>
+    <li><a href="#res-head">結果画面：上部メニュー</a></li>
+    <li><a href="#res-list">結果画面：下部一覧</a></li>
+    <li><a href="#faq">よくある質問</a></li>
+  </ol>
+</div>
+
+<!-- 本文 -->
+<div class="content">
+
+<!-- ログイン -->
+<h2 id="login">1. ログイン画面の使い方</h2>
+<p>ログイン画面では以下を入力します。</p>
+<ul>
+  <li>ID（事業所ごとに発行）</li>
+  <li>パスワード（事業所ごとに発行）</li>
+  <li>年度（初期値は当年度）</li>
+</ul>
+
+<br>
+
+<!-- examinee_head -->
+<h2 id="ex-head">2. 受診者一覧上部メニュー</h2>
+<p>ログイン後、画面上部に表示されるメニューの説明です。</p>
+
+<table width="100%" class="help-table" border="0" cellspacing="0">
+  <tr>
+    <td width="200" class="bgcolor-2"><b>年度選択</b></td>
+    <td>表示する年度を切り替えます。選択した年度に応じて一覧が更新されます。</td>
+  </tr>
+
+  <tr>
+    <td class="bgcolor-2"><b>表示更新（再表示）</b></td>
+    <td>年度や条件を変更した後、一覧を再読み込みします。</td>
+  </tr>
+
+  <tr>
+    <td class="bgcolor-2"><b>CSV 出力</b></td>
+    <td>現在表示している受診者一覧を CSV 形式でダウンロードします。</td>
+  </tr>
+
+  <tr>
+    <td class="bgcolor-2"><b>ログアウト</b></td>
+    <td>システムからログアウトします。共有端末では必ず実施してください。</td>
+  </tr>
+</table>
+
+<br>
+
+<!-- examinee_list -->
+<h2 id="ex-list">3. 受診者一覧の見方</h2>
+<p>画面下部には対象者の一覧が表示されます。</p>
+<ul>
+  <li><b>氏名・所属：</b>対象者の基本情報</li>
+  <li><b>回答状況：</b>未回答／回答済</li>
+  <li><b>個人結果：</b>権限に応じて閲覧可能</li>
+</ul>
+
+<br>
+
+<!-- result_head -->
+<h2 id="res-head">4. 結果画面上部メニュー</h2>
+<p>結果画面では、上部フレームに以下の操作が表示されます。</p>
+
+<table width="100%" class="help-table" border="0" cellspacing="0">
+  <tr>
+    <td width="200" class="bgcolor-2"><b>年度選択</b></td>
+    <td>表示する年度を切り替えます。個人結果・集団結果が年度に応じて更新されます。</td>
+  </tr>
+
+  <tr>
+    <td class="bgcolor-2"><b>表示更新（再表示）</b></td>
+    <td>年度や条件を変更した後、結果画面を再読み込みします。</td>
+  </tr>
+
+  <tr>
+    <td class="bgcolor-2"><b>個人結果</b></td>
+    <td>対象者ごとのストレスチェック結果を表示します。</td>
+  </tr>
+
+  <tr>
+    <td class="bgcolor-2"><b>集団結果</b></td>
+    <td>部署単位などの集団分析結果を表示します。</td>
+  </tr>
+
+  <tr>
+    <td class="bgcolor-2"><b>CSV 出力（集団結果）</b></td>
+    <td>集団分析結果を CSV 形式でダウンロードします。</td>
+  </tr>
+
+  <tr>
+    <td class="bgcolor-2"><b>ログアウト</b></td>
+    <td>システムからログアウトします。</td>
+  </tr>
+</table>
+
+<br>
+
+<!-- result_list -->
+<h2 id="res-list">5. 結果一覧の見方</h2>
+<p>画面下部には、選択した年度の結果が表示されます。</p>
+
+<ul>
+  <li><b>個人結果：</b>対象者ごとのストレスチェック結果</li>
+  <li><b>集団結果：</b>部署単位の集団分析結果</li>
+  <li><b>高ストレス者数：</b>集団分析で重要な指標</li>
+  <li><b>CSV 出力：</b>集団結果をダウンロード可能</li>
+</ul>
+
+<br>
+
+<!-- FAQ -->
+<h2 id="faq">6. よくある質問（FAQ）</h2>
+
+<p><b>Q. パスワードを忘れた場合は？</b><br>
+A. 管理者または事務局へお問い合わせください。</p>
+
+<p><b>Q. 表示が崩れる／操作できない</b><br>
+A. 推奨ブラウザ（Chrome / Edge）をご利用ください。</p>
+
+<p><b>Q. メンテナンス中と表示される</b><br>
+A. メンテナンス時間帯はログインできません。</p>
+
+<p><b>Q. CSV が開けない</b><br>
+A. Excel または CSV 対応ソフトをご利用ください。</p>
+
+<br><br>
+
+</div>
+</body>
+</html>
