@@ -21,7 +21,7 @@
     top: 0;
     left: 0;
     width: 100%;
-    height: 80px;
+    height: 40px;
     background: #191970;
     color: white;
     display: flex;
@@ -33,7 +33,8 @@
   }
 
   .header img {
-    height: 50px;
+    height: 36px;
+    margin-top: 2px;
     margin-right: 15px;
   }
 
@@ -75,6 +76,75 @@
   table.help-table td {
     padding: 6px;
   }
+
+  .search-condition-box {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 20px;
+  background: #fafafa;
+}
+
+.search-condition-title {
+  font-weight: bold;
+  font-size: 1.1em;
+  margin-bottom: 8px;
+  color: #333;
+  display: flex;
+  align-items: center;
+}
+
+.search-condition-title::before {
+  content: "✔";
+  color: #2e8b57; /* 緑のチェック */
+  font-weight: bold;
+  margin-right: 8px;
+  font-size: 1.2em;
+}
+
+.search-condition-desc {
+  margin-left: 12px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.search-condition-example {
+  margin-left: 20px;
+  padding: 4px 8px;
+  background: #fff;
+  border-left: 3px solid #0078d4;
+  font-size: 0.85em;
+}
+
+.warning-box {
+  border: 1px solid #e6c200;        /* 黄色系の枠 */
+  background: #fff8d8;              /* 薄い黄色背景 */
+  padding: 16px;
+  border-radius: 6px;
+  margin: 20px 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.warning-icon {
+  color: #d9534f;                   /* 赤 */
+  font-size: 1.8em;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.warning-title {
+  color: #d9534f;                   /* 赤 */
+  font-weight: bold;
+  font-size: 1.1em;
+  margin-bottom: 6px;
+}
+
+.warning-text {
+  color: #e20d0d;
+  line-height: 1.6;
+}
 </style>
 </head>
 
@@ -91,133 +161,211 @@
   <strong>目次</strong>
   <ol>
     <li><a href="#login">ログイン</a></li>
-    <li><a href="#ex-head">受診者一覧：上部メニュー</a></li>
-    <li><a href="#ex-list">受診者一覧：下部一覧</a></li>
-    <li><a href="#res-head">結果画面：上部メニュー</a></li>
-    <li><a href="#res-list">結果画面：下部一覧</a></li>
+    <li><a href="#start-Page">スタートページ</a></li>
+    <li><a href="#ex_list">受診者一覧</a></li>
+    <li><a href="#ex_print">受診案内文出力</a></li>
     <li><a href="#faq">よくある質問</a></li>
   </ol>
 </div>
 
 <!-- 本文 -->
 <div class="content">
-
+<br>
 <!-- ログイン -->
 <h2 id="login">1. ログイン画面の使い方</h2>
 <p>ログイン画面では以下を入力します。</p>
-<ul>
-  <li>ID（事業所ごとに発行）</li>
-  <li>パスワード（事業所ごとに発行）</li>
-  <li>年度（初期値は当年度）</li>
-</ul>
+<table width="100%" class="help-table" border="0" cellspacing="0">
+  <tr>
+    <td width="200" class="bgcolor-2"><b>ID</b></td>
+    <td>事業所ごとに発行されます。</td>
+  </tr>
+
+  <tr>
+    <td class="bgcolor-2"><b>パスワード</b></td>
+    <td>事業所ごとに発行されます。</td>
+  </tr>
+
+  <tr>
+    <td class="bgcolor-2"><b>年度（初期値は当年度）</b></td>
+    <td>初期値は当年度となります。</td>
+  </tr>
+</table>
+
 <div style="margin:0; padding:0; position:relative; ">
   <img src="img/login_screen.png"
        alt="ログイン画面サンプル"
        style="width:480px; height:auto; display:block; margin:0; padding:0; border:1px solid #060606;">
 </div>
 
-<p>メンテナンス中はログインボタンが無効になります。</p>
+<div class="warning-box">
+  <div class="warning-icon">⚠</div>
+  <div>
+    <div class="warning-title">注意！</div>
+    <div class="warning-text">
+      初回ログインでのパスワード変更以外でパスワードの変更はできません。<br>
+      パスワードは暗号化され保存されます。<br>
+      事業団でも変更後パスワードは把握できませんので、パスワードの管理はご注意願います。<br>
+      パスワードを忘れてしまった場合やログインできない場合は、<br>パスワードリセットを行いますので、事業団までお問合せください。
+    </div>
+  </div>
+</div>
 <br>
 
-<!-- examinee_head -->
-<h2 id="ex-head">2. 受診者一覧上部メニュー</h2>
-<p>ログイン後、画面上部に表示されるメニューの説明です。</p>
+<!-- start-Page -->
+<h2 id="start-Page">2. スタートページ</h2>
+<p>ログイン後に表示されるメニューの説明です。</p>
 
 <table width="100%" class="help-table" border="0" cellspacing="0">
   <tr>
-    <td width="200" class="bgcolor-2"><b>年度選択</b></td>
-    <td>表示する年度を切り替えます。選択した年度に応じて一覧が更新されます。</td>
+    <td width="200" class="bgcolor-2"><b>年度</b></td>
+    <td>対象年度が表示されます。</td>
   </tr>
 
   <tr>
-    <td class="bgcolor-2"><b>表示更新（再表示）</b></td>
-    <td>年度や条件を変更した後、一覧を再読み込みします。</td>
+    <td class="bgcolor-2"><b>ログオフ</b></td>
+    <td>システムからログオフします。共有端末では必ず実施してください。</td>
   </tr>
 
   <tr>
-    <td class="bgcolor-2"><b>CSV 出力</b></td>
-    <td>現在表示している受診者一覧を CSV 形式でダウンロードします。</td>
+    <td width="200" class="bgcolor-2"><b>【受診者情報一覧】</b></td>
+    <td>受診者情報一覧の表示を行います。</td>
   </tr>
 
   <tr>
-    <td class="bgcolor-2"><b>ログアウト</b></td>
-    <td>システムからログアウトします。共有端末では必ず実施してください。</td>
+    <td class="bgcolor-2"><b>【受診結果一覧】</b></td>
+    <td>受診結果一覧の表示や受診結果印刷を行います。</td>
   </tr>
 </table>
-
+<br>
 <div style="margin:0; padding:0; position:relative; ">
   <img src="img/top.png"
        alt="トップ画面サンプル"
        style="width:480px; height:auto; display:block; margin:0; padding:0; border:1px solid #060606;">
 </div>
 
-
 <br>
 
 <!-- examinee_list -->
-<h2 id="ex-list">3. 受診者一覧の見方</h2>
-<p>画面下部には対象者の一覧が表示されます。</p>
-<ul>
-  <li><b>氏名・所属：</b>対象者の基本情報</li>
-  <li><b>回答状況：</b>未回答／回答済</li>
-  <li><b>個人結果：</b>権限に応じて閲覧可能</li>
-</ul>
+<h2 id="ex-list">3. 受診者一覧</h2>
+受診者情報一覧を表示すると、まず検索条件を設定する子画面が表示されます。<br>
+絞り込みが必要な場合に各項目を入力し「検索」を押下してください。<br>
+現在の受診者情報一覧表示の絞り込みを変えたくない場合は「キャンセル」を押下してください。<br>
+いずれの押下でも検索条件子画面が消去され受診者情報一覧画面が表示されます。<br>
+受診者情報一覧画面の「検索条件変更」押下で検索条件 子画面は何度でも再表示できます。<br>
 
-<br>
+<div style="margin:0; padding:0; position:relative; ">
+  <img src="img/search_criteria.png"
+       alt="検索条件サンプル"
+       style="width:240px; height:auto; display:block; margin:0; padding:0; border:1px solid #060606;">
+</div>
 
-<!-- result_head -->
-<h2 id="res-head">4. 結果画面上部メニュー</h2>
-<p>結果画面では、上部フレームに以下の操作が表示されます。</p>
+<div class="search-condition-box">
+  <div class="search-condition-title">検索条件の動き方</div>
+  <div class="search-condition-desc">
+    <b>「前方一致」</b>：入力した文字が前方で一致した場合に表示されます。
+    <div class="search-condition-example">
+      例）入力："A部署" → "A部署1課"、"A部署2課" が表示
+    </div>
+  </div>
+  <div class="search-condition-desc">
+    <b>「後方一致」</b>：入力した文字が前方で一致した場合に表示されます。
+    <div class="search-condition-example">
+      例）入力：”Ａ部署”　“Ａ部署１課”、”Ａ部署２課”がある場合両方表示
+    </div>
+  </div>
+  <div class="search-condition-desc">
+    <b>「含まれる」</b>：入力した文字が含まれる場合に表示されます。
+    <div class="search-condition-example">
+      例）入力：”部署”　“Ａ部署Ａ”、”Ｂ部署Ａ”がある場合両方表示
+    </div>
+  </div>
+  <div class="search-condition-desc">
+    <b>「完全一致」</b>：入力した文字が完全一致している場合に表示されます。
+    <div class="search-condition-example">
+      例）入力：”Ａ部署１課”　 “Ａ部署１課”、”Ａ部署２課”がある場合　“Ａ部署１課”のみ表示
+    </div>
+  </div>
+</div>
 
+<h2 id="ex-list2">受診者一覧（一覧画面）</h2>
 <table width="100%" class="help-table" border="0" cellspacing="0">
   <tr>
-    <td width="200" class="bgcolor-2"><b>年度選択</b></td>
-    <td>表示する年度を切り替えます。個人結果・集団結果が年度に応じて更新されます。</td>
+    <td width="200" class="bgcolor-2"><b>【検索条件変更】</b></td>
+    <td>検索条件の変更を行います。</td>
   </tr>
 
   <tr>
-    <td class="bgcolor-2"><b>表示更新（再表示）</b></td>
-    <td>年度や条件を変更した後、結果画面を再読み込みします。</td>
+    <td class="bgcolor-2"><b>【受診案内文出力】</b></td>
+    <td>受診案内文のPDF出力を行います。</td>
   </tr>
 
   <tr>
-    <td class="bgcolor-2"><b>個人結果</b></td>
-    <td>対象者ごとのストレスチェック結果を表示します。</td>
-  </tr>
-
-  <tr>
-    <td class="bgcolor-2"><b>集団結果</b></td>
-    <td>部署単位などの集団分析結果を表示します。</td>
-  </tr>
-
-  <tr>
-    <td class="bgcolor-2"><b>CSV 出力（集団結果）</b></td>
-    <td>集団分析結果を CSV 形式でダウンロードします。</td>
-  </tr>
-
-  <tr>
-    <td class="bgcolor-2"><b>ログアウト</b></td>
-    <td>システムからログアウトします。</td>
+    <td class="bgcolor-2"><b>【受診状況一覧出力】</b></td>
+    <td>受診状況一覧のCSV出力を行います。</td>
   </tr>
 </table>
 
+<div style="margin:0; padding:0; position:relative; ">
+  <img src="img/ex_list.png"
+       alt="受診者一覧サンプル"
+       style="width:480px; height:auto; display:block; margin:0; padding:0; border:1px solid #060606;">
+</div>
+
+<div class="search-condition-box">
+  <div class="search-condition-title">各項目のタイトル部分をクリックすると昇順、降順、ソートなし（初期）に表示切替ができます。</div>
+</div>
 <br>
 
-<!-- result_list -->
-<h2 id="res-list">5. 結果一覧の見方</h2>
-<p>画面下部には、選択した年度の結果が表示されます。</p>
+<!-- result_head -->
+<h2 id="ex_print">4. 受診案内文出力</h2>
+<p>【受診案内文出力】では、受信案内PDF出力を行います。</p>
+<p>受診情報印刷（部署選択）画面で、部署（開始）と部署（終了）を選択し、「次へ」を押下します。<br>
+（印刷を行わない場合は【キャンセル】押下）<br>
+受診情報印刷画面で印刷範囲を確認し、問題なければ【出力】を押下すると、<br>
+PDFのダウンロード用に別画面が開き、受診案内文のPDFファイルが出力されますので、<br>
+ブラウザでダウンロード操作をしてください。
+印刷範囲を修正したい場合は「戻る」押下して範囲を再設定してください。
+</p>
 
-<ul>
-  <li><b>個人結果：</b>対象者ごとのストレスチェック結果</li>
-  <li><b>集団結果：</b>部署単位の集団分析結果</li>
-  <li><b>高ストレス者数：</b>集団分析で重要な指標</li>
-  <li><b>CSV 出力：</b>集団結果をダウンロード可能</li>
-</ul>
+<table width="100%" class="help-table" border="0" cellspacing="0">
+  <tr>
+    <td>
+    <div style="margin:0; padding:0; position:relative; ">
+      <img src="img/ex_print1.png"
+          alt="出力１サンプル"
+          style="width:300px; height:auto; display:block; margin:0; padding:0; border:1px solid #060606;">
+    </div>
+    </td>
+    <td>
+    <div style="margin:0; padding:0; position:relative; ">
+      <img src="img/ex_print2.png"
+          alt="出力２サンプル"
+          style="width:300px; height:auto; display:block; margin:0; padding:0; border:1px solid #060606;">
+    </div>
+    </td>
+  </tr>
+</table>
+<div class="warning-box">
+  <div class="warning-icon">⚠</div>
+  <div>
+    <div class="warning-title"></div>
+    <div class="warning-text">
+      PDFのダウンロード用に別画面を表示しただけでは、<br>
+      お使いのPCへはPDFファイルはダウンロードされていません。<br>
+      ファイルが必要な場合は、必ずブラウザでダウンロード操作をしてください。<br>
+    </div>
+  </div>
+</div>
+<br>
 
 <br>
+
 
 <!-- FAQ -->
-<h2 id="faq">6. よくある質問（FAQ）</h2>
+<h2 id="faq">5. よくある質問（FAQ）</h2>
+
+<p><b>Q. 受診者がダウンロードする受診結果のPDFパスワードは何ですか？</b><br>
+A. 「受診案内文」のパスワードと同じものです。</p>
 
 <p><b>Q. パスワードを忘れた場合は？</b><br>
 A. 管理者または事務局へお問い合わせください。</p>
