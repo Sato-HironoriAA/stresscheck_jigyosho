@@ -161,9 +161,11 @@
   <strong>目次</strong>
   <ol>
     <li><a href="#login">ログイン</a></li>
-    <li><a href="#start-Page">スタートページ</a></li>
+    <li><a href="#start_Page">スタートページ</a></li>
     <li><a href="#ex_list">受診者一覧</a></li>
     <li><a href="#ex_print">受診案内文出力</a></li>
+    <li><a href="#ex_results">受診結果一覧</a></li>
+    <li><a href="#ex_results_print">受診結果出力</a></li>
     <li><a href="#faq">よくある質問</a></li>
   </ol>
 </div>
@@ -212,7 +214,7 @@
 <br>
 
 <!-- start-Page -->
-<h2 id="start-Page">2. スタートページ</h2>
+<h2 id="start_Page">2. スタートページ</h2>
 <p>ログイン後に表示されるメニューの説明です。</p>
 
 <table width="100%" class="help-table" border="0" cellspacing="0">
@@ -246,7 +248,7 @@
 <br>
 
 <!-- examinee_list -->
-<h2 id="ex-list">3. 受診者一覧</h2>
+<h2 id="ex_list">3. 受診者一覧</h2>
 受診者情報一覧を表示すると、まず検索条件を設定する子画面が表示されます。<br>
 絞り込みが必要な場合に各項目を入力し「検索」を押下してください。<br>
 現在の受診者情報一覧表示の絞り込みを変えたくない場合は「キャンセル」を押下してください。<br>
@@ -287,7 +289,7 @@
   </div>
 </div>
 
-<h2 id="ex-list2">受診者一覧（一覧画面）</h2>
+<h2 id="ex_list2">受診者一覧（一覧画面）</h2>
 <table width="100%" class="help-table" border="0" cellspacing="0">
   <tr>
     <td width="200" class="bgcolor-2"><b>【検索条件変更】</b></td>
@@ -359,10 +361,131 @@ PDFのダウンロード用に別画面が開き、受診案内文のPDFファ�
 <br>
 
 <br>
+<!-- ex_results -->
+<h2 id="ex_results">5. 受診結果一覧</h2>
+受診結果一覧を表示すると、まず検索条件を設定する子画面が表示されます。<br>
+絞り込みが必要な場合に各項目を入力し「検索」を押下してください。<br>
+現在の受診結果一覧表示の絞り込みを変えたくない場合は「キャンセル」を押下してください。<br>
+いずれの押下でも検索条件子画面が消去され受診結果一覧画面が表示されます。<br>
+受診結果一覧画面の「検索条件変更」押下で検索条件 子画面は何度でも再表示できます。<br>
 
+<div style="margin:0; padding:0; position:relative; ">
+  <img src="img/search_criteria2.png"
+       alt="検索条件サンプル"
+       style="width:240px; height:auto; display:block; margin:0; padding:0; border:1px solid #060606;">
+</div>
+
+<div class="search-condition-box">
+  <div class="search-condition-title">検索条件の動き方</div>
+  <div class="search-condition-desc">
+    <b>「前方一致」</b>：入力した文字が前方で一致した場合に表示されます。
+    <div class="search-condition-example">
+      例）入力："A部署" → "A部署1課"、"A部署2課" が表示
+    </div>
+  </div>
+  <div class="search-condition-desc">
+    <b>「後方一致」</b>：入力した文字が前方で一致した場合に表示されます。
+    <div class="search-condition-example">
+      例）入力：”Ａ部署”　“Ａ部署１課”、”Ａ部署２課”がある場合両方表示
+    </div>
+  </div>
+  <div class="search-condition-desc">
+    <b>「含まれる」</b>：入力した文字が含まれる場合に表示されます。
+    <div class="search-condition-example">
+      例）入力：”部署”　“Ａ部署Ａ”、”Ｂ部署Ａ”がある場合両方表示
+    </div>
+  </div>
+  <div class="search-condition-desc">
+    <b>「完全一致」</b>：入力した文字が完全一致している場合に表示されます。
+    <div class="search-condition-example">
+      例）入力：”Ａ部署１課”　 “Ａ部署１課”、”Ａ部署２課”がある場合　“Ａ部署１課”のみ表示
+    </div>
+  </div>
+</div>
+
+<h2 id="ex_results2">受診結果一覧（一覧画面）</h2>
+<table width="100%" class="help-table" border="0" cellspacing="0">
+  <tr>
+    <td width="200" class="bgcolor-2"><b>【検索条件変更】</b></td>
+    <td>検索条件の変更を行います。</td>
+  </tr>
+
+  <tr>
+    <td class="bgcolor-2"><b>【医師面談受否一覧出力】</b></td>
+    <td>医師面談受否一覧のCSV出力を行います。</td>
+  </tr>
+
+  <tr>
+    <td class="bgcolor-2"><b>【受診結果出力】</b></td>
+    <td>受診状況一覧のPDF出力を行います。</td>
+  </tr>
+
+  <tr>
+    <td class="bgcolor-2"><b>【集団分析出力】</b></td>
+    <td>集団分析のZIP出力を行います。</td>
+  </tr>
+</table>
+
+<div style="margin:0; padding:0; position:relative; ">
+  <img src="img/ex_list2.png"
+       alt="受診者一覧サンプル"
+       style="width:480px; height:auto; display:block; margin:0; padding:0; border:1px solid #060606;">
+</div>
+
+<div class="search-condition-box">
+  <div class="search-condition-title">各項目のタイトル部分をクリックすると昇順、降順、ソートなし（初期）に表示切替ができます。</div>
+</div>
+<br>
+
+<!-- result_head -->
+<h2 id="ex_results_print">6.受診結果出力</h2>
+<p>【受診結果出力】では、受診結果PDF出力を行います。</p>
+<p>受診情報印刷（部署選択）画面で、部署（開始）と部署（終了）を選択し、「次へ」を押下します。<br>
+（印刷を行わない場合は【キャンセル】押下）<br>
+受診情報印刷画面で印刷範囲を確認し、問題なければ【出力】を押下すると、<br>
+PDFのダウンロード用に別画面が開き、受診案内文のPDFファイルが出力されますので、<br>
+ブラウザでダウンロード操作をしてください。<br>
+印刷範囲を修正したい場合は「戻る」押下して範囲を再設定してください。<br>
+</p>
+
+<table width="100%" class="help-table" border="0" cellspacing="0">
+  <tr>
+    <td>
+    <div style="margin:0; padding:0; position:relative; ">
+      <img src="img/ex_print3.png"
+          alt="出力１サンプル"
+          style="width:300px; height:auto; display:block; margin:0; padding:0; border:1px solid #060606;">
+    </div>
+    </td>
+    <td>
+    <div style="margin:0; padding:0; position:relative; ">
+      <img src="img/ex_print4.png"
+          alt="出力２サンプル"
+          style="width:300px; height:auto; display:block; margin:0; padding:0; border:1px solid #060606;">
+    </div>
+    </td>
+  </tr>
+</table>
+<div class="warning-box">
+  <div class="warning-icon">⚠</div>
+  <div>
+    <div class="warning-title"></div>
+    <div class="warning-text">
+      ●PDFのダウンロード用に別画面を表示しただけでは、<br>
+       &nbsp;お使いのPCへはPDFファイルはダウンロードされていません。<br>
+       &nbsp;ファイルが必要な場合は、必ずブラウザでダウンロード操作をしてください。<br>
+    </div>
+    <br>
+    <div class="warning-text">
+     ●事業所サイトからダウンロードしたPDFにはパスワード保護されていません。<br>
+      &nbsp;お取り扱いはご注意ください。
+    </div>
+  </div>
+</div>
+<br>
 
 <!-- FAQ -->
-<h2 id="faq">5. よくある質問（FAQ）</h2>
+<h2 id="faq">7. よくある質問（FAQ）</h2>
 
 <p><b>Q. 受診者がダウンロードする受診結果のPDFパスワードは何ですか？</b><br>
 A. 「受診案内文」のパスワードと同じものです。</p>
